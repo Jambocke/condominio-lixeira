@@ -90,12 +90,10 @@ function renderizarDatasFuturas() {
         botaoAdicionar.textContent = "Adicionar";
 
         botaoAdicionar.addEventListener("click", function () {
-            const link = gerarLinkGoogleAgenda(
+            adicionarAoCalendario(
                 data,
                 numeroCasaSelecionada
             );
-
-            window.open(link, "_blank", "noopener,noreferrer");
         });
 
         item.appendChild(textoData);
@@ -126,12 +124,10 @@ botaoCalendario.addEventListener("click", function () {
         return;
     }
 
-    const link = gerarLinkGoogleAgenda(
+    adicionarAoCalendario(
         datasDaCasaSelecionada[0],
         numeroCasaSelecionada
     );
-
-    window.open(link, "_blank", "noopener,noreferrer");
 });
 
 botaoFuturas.addEventListener("click", function () {
