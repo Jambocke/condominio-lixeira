@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.card {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px 24px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.icone {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: 30px;
+}
+
+.introducao {
+    margin: 0 0 28px;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    text-align: left;
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+input:focus {
+    outline: 3px solid rgba(37, 99, 235, 0.18);
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(0.96);
+}
+
+.botao-secundario {
+    margin-top: 10px;
+    background: transparent;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.mensagem-erro {
+    min-height: 20px;
+    margin: 0;
+    color: #b91c1c;
+    text-align: left;
+}
+
+.resultado {
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.casa-selecionada {
+    margin: 0 0 20px;
+    font-size: 18px;
+}
+
+.rotulo-data {
+    margin-bottom: 10px;
+    color: #4b5563;
+}
+
+.dia-semana {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.data-principal {
+    margin: 6px 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.horario {
+    margin: 0 0 24px;
+    font-size: 20px;
+}
+
+.datas-futuras {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.item-data-futura {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.item-data-futura button {
+    width: auto;
+    padding: 9px 12px;
+    font-size: 14px;
+}
+
+.oculto {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 14px;
+        align-items: flex-start;
+    }
+
+    .card {
+        margin-top: 18px;
+        padding: 26px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .data-principal {
+        font-size: 24px;
+    }
+}

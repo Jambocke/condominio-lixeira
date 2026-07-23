@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escala da Lixeira</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <main class="container">
+        <section class="card">
+            <div class="icone" aria-hidden="true">🗑️</div>
+
+            <h1>Escala da Lixeira</h1>
+
+            <p class="introducao">
+                Informe o número da sua casa para consultar a próxima data.
+            </p>
+
+            <form id="form-consulta">
+                <label for="numero-casa">Número da casa</label>
+
+                <input
+                    id="numero-casa"
+                    name="numeroCasa"
+                    type="number"
+                    min="1"
+                    max="20"
+                    inputmode="numeric"
+                    placeholder="Ex.: 7"
+                    required
+                >
+
+                <button type="submit">
+                    Ver minha próxima data
+                </button>
+
+                <p id="mensagem-erro" class="mensagem-erro" role="alert"></p>
+            </form>
+
+            <section id="resultado" class="resultado oculto">
+                <p class="casa-selecionada">
+                    Casa <strong id="resultado-casa"></strong>
+                </p>
+
+                <p class="rotulo-data">Sua próxima responsabilidade será:</p>
+
+                <p id="resultado-dia-semana" class="dia-semana"></p>
+                <p id="resultado-data" class="data-principal"></p>
+                <p id="resultado-horario" class="horario"></p>
+
+                <button id="botao-calendario" type="button">
+                    Adicionar ao Google Agenda
+                </button>
+
+                <button id="botao-futuras" class="botao-secundario" type="button">
+                    Ver próximas datas
+                </button>
+
+                <div id="datas-futuras" class="datas-futuras oculto"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/escala.js"></script>
+    <script src="js/calendario.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
